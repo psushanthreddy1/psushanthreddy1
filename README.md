@@ -119,6 +119,10 @@ An intelligent personal finance management project designed to help users manage
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
+<a href="https://psushanthreddy1.github.io/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8A5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
 </div>
 
 ---
