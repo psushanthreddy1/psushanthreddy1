@@ -16,7 +16,7 @@
   <a href="https://github.com/psushanthreddy1">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
   </a>
-  <a href="https://linkedin.com/in/p-sushanth-reddy">
+  <a href="https://www.linkedin.com/in/p-sushanth-reddy-369b22341/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
